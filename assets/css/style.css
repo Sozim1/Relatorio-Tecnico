@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, Segoe UI, Arial, sans-serif;
+    background-color: #f5f6f8;
+    color: #222;
+    margin: 0;
+    padding: 0 20px 40px;
+}
+
+header h1 {
+    font-size: 1.6rem;
+    padding: 24px 0 8px;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.controles {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+#busca {
+    flex: 1;
+    min-width: 220px;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    box-sizing: border-box;
+}
+
+#busca:focus {
+    outline: none;
+    border-color: #3b6ef6;
+}
+
+#btn-download {
+    padding: 10px 16px;
+    background-color: #3b6ef6;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background-color 0.15s ease;
+}
+
+#btn-download:hover {
+    background-color: #2d57cc;
+}
+
+.resumo {
+    color: #666;
+    font-size: 0.85rem;
+    margin: 0 0 12px;
+}
+
+table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* Larguras proporcionais por coluna, na mesma ordem do <thead> */
+th:nth-child(1), td:nth-child(1) { width: 28%; }
+th:nth-child(2), td:nth-child(2) { width: 32%; }
+th:nth-child(3), td:nth-child(3) { width: 22%; }
+th:nth-child(4), td:nth-child(4) { width: 18%; }
+
+td {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+thead th {
+    background-color: #eef1f7;
+    text-align: left;
+    padding: 12px 14px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #444;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+}
+
+thead th:hover {
+    background-color: #e2e6ee;
+}
+
+thead th::after {
+    content: '';
+    display: inline-block;
+    width: 10px;
+    margin-left: 4px;
+}
+
+thead th.ordenado-asc::after {
+    content: '▲';
+    font-size: 0.7rem;
+}
+
+thead th.ordenado-desc::after {
+    content: '▼';
+    font-size: 0.7rem;
+}
+
+tbody td {
+    padding: 10px 14px;
+    border-top: 1px solid #eee;
+    font-size: 0.9rem;
+}
+
+tbody tr:hover {
+    background-color: #f9fafc;
+}
+
+@media (max-width: 600px) {
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
