@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
+    <meta name="format-detection" content="telephone=no, email=no, address=no">
     <title>Relatório de Clientes</title>
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -12,7 +12,7 @@
 </header>
 
 <main>
-    <div class="controlls">
+    <div class="controles">
         <input type="text" id="busca" placeholder="Buscar nome,email ou cidade..">
         <button id="btn-download">Baixar CSV</button>
     </div>
@@ -28,7 +28,7 @@
             </tr>
         </thead>
         <tbody>
-
+            <!--aqui a gente chama via JS-->
         </tbody>
     </table>
 </main>

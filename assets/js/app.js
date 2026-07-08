@@ -55,6 +55,14 @@ document.addEventListener('DOMContentLoaded', () => {
         ordenacao.asc = (ordenacao.coluna === coluna) ? !ordenacao.asc : true;
         ordenacao.coluna = coluna;
 
+        // Atualiza as classes visuais de ordenação nos cabeçalhos
+        document.querySelectorAll('th[data-coluna]').forEach(th => {
+            th.classList.remove('ordenado-asc', 'ordenado-desc');
+            if (th.dataset.coluna === coluna) {
+                th.classList.add(ordenacao.asc ? 'ordenado-asc' : 'ordenado-desc');
+            }
+        });
+
         const linhasAtuais = [...tbody.querySelectorAll('tr')].map(tr => ({
             nome: tr.children[0].textContent,
             email: tr.children[1].textContent,
